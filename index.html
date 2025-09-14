@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>贪吃蛇游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>贪吃蛇游戏</h1>
+        <div class="game-container">
+            <div class="game-info">
+                <div class="score">分数: <span id="score">0</span></div>
+                <div class="high-score">最高分: <span id="highScore">0</span></div>
+            </div>
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            <div class="controls">
+                <button id="startBtn">开始游戏</button>
+                <button id="pauseBtn">暂停</button>
+                <button id="restartBtn">重新开始</button>
+                <button id="soundBtn">音效: 开</button>
+            </div>
+            <div class="speed-control">
+                <label for="speedSlider">速度: <span id="speedValue">正常</span></label>
+                <input type="range" id="speedSlider" min="1" max="3" value="2" step="1">
+            </div>
+            <div class="mobile-controls">
+                <button id="upBtn">↑</button>
+                <div class="horizontal-controls">
+                    <button id="leftBtn">←</button>
+                    <button id="rightBtn">→</button>
+                </div>
+                <button id="downBtn">↓</button>
+            </div>
+        </div>
+        <div class="instructions">
+            <h2>游戏说明</h2>
+            <p>使用键盘方向键或屏幕上的按钮控制蛇的移动方向。</p>
+            <p>吃到食物可以增加分数和蛇的长度。</p>
+            <p>撞到墙壁或自己的身体游戏结束。</p>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
